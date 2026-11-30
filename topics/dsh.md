@@ -17,3 +17,5 @@
 2026-11-22：[DSH感知与操作工具详解](../lessons/dsh-perception-tools.md)，对应B34；从分镜/ASR、实时陪看到Windows操作，附依赖、参数与最小验证案例。
 
 [CREMATOR工具结果管理](../lessons/cremator-context-memory.md)：官方文档补充，关联视频待读。
+
+[角色对话与记忆星图展示解读](../lessons/video-call-demo.md)：B38，音轨无可信教学说明，按可见界面分析。

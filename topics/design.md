@@ -19,3 +19,5 @@ X26画面14.3秒已定位[hugohe3/ppt-master](https://github.com/hugohe3/ppt-mas
 ## 一个练习贯穿三类内容
 
 用同一份虚构产品brief制作落地页、5页介绍和一张宣传图。检查三者的主张、配色、字体及行动目标是否一致；同时记录哪些步骤需要模型推理、哪些需要图像工具、哪些需要人工选择。
+
+[多人生图展示解读](../lessons/multi-character-image-demo.md)：属性归属、空间关系与评价练习。

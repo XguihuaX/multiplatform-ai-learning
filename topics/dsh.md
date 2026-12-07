@@ -21,3 +21,7 @@
 [角色对话与记忆星图展示解读](../lessons/video-call-demo.md)：B38，音轨无可信教学说明，按可见界面分析。
 
 12月4日：CREMATOR讲义已补齐原视频全段转写与关键画面，含成本和缓存的真实时间定位。
+
+## 2026-12-07：理解扩展再组合
+
+[Skill、MCP、CLI、Hook及checkup详细讲义](../lessons/agent-extension-checkup.md)：区分流程、外部连接、程序、事件检查与宿主插件，附自动学习工作流案例及真实视频时间轴。

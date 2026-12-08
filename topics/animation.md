@@ -24,3 +24,7 @@
 2026-11-21：[Fleshy接触形变说明](../lessons/fleshy-contact-deformation.md)，补充接触表现与应用条件。
 
 [日常动画首帧与逐镜制作](../lessons/animation-first-frame-workflow.md)：B35关联官方文档补充，视频正文待读。
+
+## 单图角色分层
+
+[AstraLayering实测解读与使用路线](../lessons/astra-layering.md)：结构、临摹与补全分别验收；附工作台步骤和桌宠素材案例。B58/B59/B61已取得媒体，驱动与VRM正文尚待学习。

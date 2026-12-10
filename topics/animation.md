@@ -28,3 +28,8 @@
 ## 单图角色分层
 
 [AstraLayering实测解读与使用路线](../lessons/astra-layering.md)：结构、临摹与补全分别验收；附工作台步骤和桌宠素材案例。B58/B59/B61已取得媒体，驱动与VRM正文尚待学习。
+
+## 表情素材与连续驱动
+
+- [SoullinkEmotion3D](../lessons/soullink-emotion-3d.md)：VAD、AU、头眼独立控制及文字表演。
+- [LumenACTF](../lessons/lumenactf-expression-extraction.md)：从视频提取可编辑轨道的思路与质量检查，安装入口尚待核实。

@@ -2336,13 +2336,17 @@
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1ZukXzNEQT/",
     "reviewed_at": "2026-12-10",
-    "coverage": "官方收藏列表与简介；双轨媒体已下载，正文待读",
-    "summary": "简介线索（未完成正文核查）：Github链接：https://github.com/wrong-nebula/forma/tree/main",
-    "verification": "未将媒体下载算作视频学习；标题中的能力说法待核查。",
-    "next_action": "读取全段音轨与画面，整理具体方法和可复用入口。",
-    "references": [],
+    "coverage": "全段ASR审读、全时轴15张画面抽样、原生字幕接口无轨道、分P接口核对、当前官方语言/格式说明",
+    "summary": "Forma现名Sculta，面向Agent的参数化几何工具；讲解单位、布尔、CLI/MCP、导出验收与Blender分工；校正视频将汇总token称为平均值的口径。",
+    "verification": "已核实仓库重定向及P1时长；性能与成本保留为来源演示，未本机复跑。",
+    "next_action": "按需用同一尺寸任务比较实际Agent成本与几何质量；未安装引擎。",
+    "references": [
+      "https://github.com/wrong-nebula/sculta",
+      "https://github.com/wrong-nebula/sculta/blob/main/docs/reference/language-and-formats.md",
+      "https://github.com/wrong-nebula/sculta/blob/main/docs/agent-setup.md"
+    ],
     "note_path": "knowledge/animation/B66.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "已完成详细原理与使用路线讲义；未安装实测",
     "full_video_reviewed": false,
     "published_at": "2026-12-07T19:50:13+08:00",
     "favorited_at": "2026-12-10T00:40:45+08:00",
@@ -2350,7 +2354,19 @@
     "duration_hms": "00:03:42",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-10"
+    "favorite_last_seen_at": "2026-12-10",
+    "lesson_body_path": "lessons/forma-sculta-agent-modeling.md",
+    "visual_observations": "全时轴15帧抽样：建模对比图、几何工具说明、测试表、发动机/爆炸图、桌子案例及Agent终端。",
+    "audio_notes": "00:00–03:41全段审读；汇总token与单项平均值的差异在讲义单列。",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 44254496873,
+        "title": "Blender又被爆改了？仅1.7MB➡️专门给Agent用的建模软件",
+        "duration_seconds": 222,
+        "duration_hms": "00:03:42"
+      }
+    ]
   },
   {
     "id": "B67",

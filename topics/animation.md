@@ -33,3 +33,7 @@
 
 - [SoullinkEmotion3D](../lessons/soullink-emotion-3d.md)：VAD、AU、头眼独立控制及文字表演。
 - [LumenACTF](../lessons/lumenactf-expression-extraction.md)：从视频提取可编辑轨道的思路与质量检查，安装入口尚待核实。
+
+## Agent几何工具
+
+[Forma／Sculta建模讲义](../lessons/forma-sculta-agent-modeling.md)：规则零件、单位与布尔、模型验收；导出不保留角色绑定和动画，作为独立道具生产工具理解。

@@ -37,3 +37,5 @@
 ## Agent几何工具
 
 [Forma／Sculta建模讲义](../lessons/forma-sculta-agent-modeling.md)：规则零件、单位与布尔、模型验收；导出不保留角色绑定和动画，作为独立道具生产工具理解。
+
+[Seedom实景合成准备说明](../lessons/seedom-setup-notes.md)：官方资料补充，视频正文尚未完成。

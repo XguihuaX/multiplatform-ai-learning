@@ -2314,8 +2314,11 @@
     "coverage": "官方收藏列表与简介；双轨媒体已下载，正文待读",
     "summary": "简介线索（未完成正文核查）：基于高斯泼溅的实景合成工具完整教程。希望对你有帮助，有什么问题可以在评论区提出\n视频中提到的工具：\nhttps://gith⚡ub.c⚡om/DingBu⚡Doa/See⚡dom\nhttps://gith⚡ub.com/DingBu⚡Doa/See⚡domLauncher",
     "verification": "未将媒体下载算作视频学习；标题中的能力说法待核查。",
-    "next_action": "读取全段音轨与画面，整理具体方法和可复用入口。",
-    "references": [],
+    "next_action": "官方资料补充见lessons/seedom-setup-notes.md；仍需读取完整视频音轨与画面，核对高斯泼溅操作。",
+    "references": [
+      "https://github.com/DingBuDoa/Seedom",
+      "https://github.com/DingBuDoa/SeedomLauncher"
+    ],
     "note_path": "knowledge/animation/B65.md",
     "learning_status": "媒体已下载，待正文学习",
     "full_video_reviewed": false,

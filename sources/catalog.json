@@ -2379,14 +2379,14 @@
     "author": "樂樂lor",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV13KkYziE2U/",
-    "reviewed_at": "2026-12-10",
-    "coverage": "官方收藏列表与简介；双轨媒体已下载，正文待读",
-    "summary": "简介线索（未完成正文核查）：以前做过类似插件，但也就那样",
-    "verification": "未将媒体下载算作视频学习；标题中的能力说法待核查。",
-    "next_action": "读取全段音轨与画面，整理具体方法和可复用入口。",
+    "reviewed_at": "2026-12-12",
+    "coverage": "Video Understanding全时轴10帧及38–48秒5帧细读，画面字幕核对；全段本地ASR审读",
+    "summary": "少量控制环塑形、循环边选择与松弛的画面操作解读；附软质外壳练习和AI分步修改思路。",
+    "verification": "画面标示BL5.3；具体菜单/新增功能未官方核查，未本机复现。",
+    "next_action": "核对当前版本操作名称、模拟设置与实机步骤；分P接口412，独立P名称未确认。",
     "references": [],
     "note_path": "knowledge/animation/B67.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "已完成画面解读；完整操作复现待核查",
     "full_video_reviewed": false,
     "published_at": "2026-12-07T05:00:00+08:00",
     "favorited_at": "2026-12-10T00:35:47+08:00",
@@ -2394,6 +2394,9 @@
     "duration_hms": "00:01:23",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-10"
+    "favorite_last_seen_at": "2026-12-10",
+    "lesson_body_path": "lessons/curved-loop-modeling.md",
+    "visual_observations": "00:25环切，00:33控制环调整，00:40边选择，00:44松弛循环边，00:58顶点调整，01:06换方向观察。",
+    "audio_notes": "00:00–01:21口播；补充曲线分布循环边、布料下坠及连接处修整，完整模拟参数未知。"
   }
 ]

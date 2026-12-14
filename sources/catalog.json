@@ -2093,14 +2093,17 @@
     "author": "开源项目盘点",
     "category": "科研与模型训练",
     "url": "https://www.bilibili.com/video/BV1pb3D61E94/",
-    "reviewed_at": "2026-12-07",
-    "coverage": "官方收藏列表与简介；音视频正文待读",
-    "summary": "简介线索（尚未核查）：英伟达最新开源视觉定位模型 LocateAnything，仅3B参数却打出32B的战斗力。你只用说一句话，它就能在图片和视频里精准框出目标，目标检测、界面定位、文字识别全都能做，消费级显卡就能跑。",
-    "verification": "标题和简介中的能力、性能及会议归属尚未核查，不作为学习结论。",
-    "next_action": "2026-12-08已下载双轨媒体；待转写与画面学习后编写讲义。",
-    "references": [],
+    "reviewed_at": "2026-12-13",
+    "coverage": "P1 同标题，68秒；公开字幕列表为空，审读本地全段ASR和12帧，核对模型卡及评测表。",
+    "summary": "用自然语言在截图中定位目标；比较图标与文字定位，演算裁剪坐标还原。",
+    "verification": "ScreenSpot-Pro 平均60.3对GUI-Owl-32B的58.0；创意软件文字落后。查询数视频1.03亿，模型卡超过1.38亿。",
+    "next_action": "独立验证不同缩放下的图标命中和缺失目标误报。",
+    "references": [
+      "https://huggingface.co/nvidia/LocateAnything-3B",
+      "https://github.com/gammahazard/locate-anything"
+    ],
     "note_path": "knowledge/research-training/B57.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "已完成视频方法讲义，未实测",
     "full_video_reviewed": false,
     "published_at": "2026-08-02T10:42:59+08:00",
     "favorited_at": "2026-12-06T10:03:21+08:00",
@@ -2108,7 +2111,10 @@
     "duration_hms": "00:01:08",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-07"
+    "favorite_last_seen_at": "2026-12-13",
+    "lesson_body_path": "lessons/locate-anything.md",
+    "visual_observations": "00:12 文档框选，00:36 红色按钮，00:48 表格，00:54 训练数字，01:06 PBD。",
+    "audio_notes": "00:00–01:07 全段转写审读，定位需求、并行预测与应用。"
   },
   {
     "id": "B58",
@@ -2398,5 +2404,35 @@
     "lesson_body_path": "lessons/curved-loop-modeling.md",
     "visual_observations": "00:25环切，00:33控制环调整，00:40边选择，00:44松弛循环边，00:58顶点调整，01:06换方向观察。",
     "audio_notes": "00:00–01:21口播；补充曲线分布循环边、布料下坠及连接处修整，完整模拟参数未知。"
+  },
+  {
+    "id": "B68",
+    "source_id": "BV1gUCtzxEYL",
+    "platform": "bilibili",
+    "title": "Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程",
+    "author": "无人知晓的Luke",
+    "category": "工具与工作流",
+    "url": "https://www.bilibili.com/video/BV1gUCtzxEYL/",
+    "reviewed_at": "2026-12-13",
+    "coverage": "公开字幕列表为空；本地双轨，分段ASR与40帧抽样。",
+    "summary": "IPv4 与 IPv6 出口可能不同；用网络、应用和实际连接三层记录定位差异。",
+    "verification": "RFC 8305 说明双栈连接选择；地址和地区提示不足以证明封号原因。",
+    "next_action": "各版本客户端行为和不同网络的复现待核。",
+    "references": [
+      "https://www.rfc-editor.org/rfc/rfc8305.html"
+    ],
+    "note_path": "knowledge/workflows/B68.md",
+    "learning_status": "双栈诊断原理讲义，平台配置未复现",
+    "full_video_reviewed": false,
+    "published_at": "2026-12-11T20:00:00+08:00",
+    "favorited_at": "2026-12-13T16:12:00+08:00",
+    "duration_seconds": 1278,
+    "duration_hms": "00:21:18",
+    "part_count": 1,
+    "favorite_folder_id": "4521263039",
+    "favorite_last_seen_at": "2026-12-13",
+    "lesson_body_path": "lessons/dual-stack-observations.md",
+    "visual_observations": "01:24 检测页 n/a；后段展示 Windows、移动端、路由器与域名解析。",
+    "audio_notes": "按讲义时间轴记录，专有名词以画面为准。"
   }
 ]

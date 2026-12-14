@@ -22,7 +22,7 @@
 
 ## 收藏素材与原始出处
 
-共94项：B站67项、小红书27项。下列阅读范围是素材处理记录，不等同于对应完整课程已经写成讲义。
+共95项：B站68项、小红书27项。下列阅读范围是素材处理记录，不等同于对应完整课程已经写成讲义。
 
 <details>
 <summary>DSH · 26项素材</summary>
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary>工具与工作流 · 5项素材</summary>
+<summary>工具与工作流 · 6项素材</summary>
 
 | 素材记录 | 实际阅读范围 |
 | --- | --- |
@@ -68,6 +68,7 @@
 | [X17 · 释放双手，让AI全权接管电脑](workflows/X17.md) | 正文标签＋本地视频关键帧抽样＋全段本地ASR审读/音轨检查 |
 | [X18 · Harness深度解析（上）：从工作几秒到连续数周](workflows/X18.md) | 完整正文＋本地视频关键帧抽样＋全段本地ASR审读/音轨检查 |
 | [X20 · Codex使用必做动作](workflows/X20.md) | 正文标签＋本地视频关键帧抽样＋全段本地ASR审读/音轨检查 |
+| [B68 · Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程](workflows/B68.md) | 公开字幕列表为空；本地双轨，分段ASR与40帧抽样。 |
 
 </details>
 
@@ -97,7 +98,7 @@
 | [X12 · DeepSeek-R1蒸馏Qwen-7B强在哪？](research-training/X12.md) | 正文标签＋官方文档补充＋本地视频关键帧抽样＋全段本地ASR审读/音轨检查 |
 | [X19 · 谷歌全自动科研AI：ScientistTwo](research-training/X19.md) | 正文＋原论文摘要与项目页＋本地视频关键帧抽样＋全段本地ASR审读/音轨检查 |
 | [B33 · JoVox：轻量性生成高保真 3D 体素， MACaQ：快、小、好的量化模型](research-training/B33.md) | 全段本地ASR审读、覆盖时间轴关键帧拼图、JoVox与MACaQ官方README |
-| [B57 · 英伟达开源了定位万物的AI模型，3B参数干出32B战斗力，一句话就能框出图里任何目标，笔记本也能跑](research-training/B57.md) | 官方收藏列表与简介；音视频正文待读 |
+| [B57 · 英伟达开源了定位万物的AI模型，3B参数干出32B战斗力，一句话就能框出图里任何目标，笔记本也能跑](research-training/B57.md) | P1 同标题，68秒；公开字幕列表为空，审读本地全段ASR和12帧，核对模型卡及评测表。 |
 | [B60 · 告别灾难性遗忘！Finetuning with Sampling【NeurIPS'26】](research-training/B60.md) | 官方收藏列表与简介；音视频正文待读 |
 
 </details>

@@ -1,5 +1,7 @@
 **学习正文：[《训练方法、Infra与最小实验》](../lessons/research-training.md)。** 以下保留跨素材整理记录。
 
+2026-12-13 · [B57 图像定位](../lessons/locate-anything.md)：按图标和文字拆开看 ScreenSpot-Pro，再用裁剪图还原坐标，区分框选能力与完整操作成功率。
+
 # 科研闭环与模型训练
 
 ## 从收藏中提取的研究流程

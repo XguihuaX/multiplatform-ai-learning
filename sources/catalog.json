@@ -238,7 +238,23 @@
     "duration_hms": "00:04:28",
     "part_count": 2,
     "favorite_last_seen_at": "2026-11-24",
-    "favorite_folder_id": "4521263039"
+    "favorite_folder_id": "4521263039",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 42840096884,
+        "title": "工作流介绍",
+        "duration_seconds": 159,
+        "duration_hms": "00:02:39"
+      },
+      {
+        "page": 2,
+        "cid": 42847503353,
+        "title": "工具教程",
+        "duration_seconds": 109,
+        "duration_hms": "00:01:49"
+      }
+    ]
   },
   {
     "id": "B10",
@@ -446,7 +462,23 @@
     "duration_hms": "00:04:16",
     "part_count": 2,
     "favorite_last_seen_at": "2026-11-24",
-    "favorite_folder_id": "4521263039"
+    "favorite_folder_id": "4521263039",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 42707061443,
+        "title": "p1宣传视频",
+        "duration_seconds": 117,
+        "duration_hms": "00:01:57"
+      },
+      {
+        "page": 2,
+        "cid": 42707062486,
+        "title": "P2完整实机演示",
+        "duration_seconds": 139,
+        "duration_hms": "00:02:19"
+      }
+    ]
   },
   {
     "id": "B18",
@@ -607,7 +639,23 @@
     "duration_hms": "00:05:29",
     "part_count": 2,
     "favorite_last_seen_at": "2026-11-24",
-    "favorite_folder_id": "4521263039"
+    "favorite_folder_id": "4521263039",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 43685054190,
+        "title": "p1宣传视频",
+        "duration_seconds": 102,
+        "duration_hms": "00:01:42"
+      },
+      {
+        "page": 2,
+        "cid": 43685054236,
+        "title": "p2实机演示",
+        "duration_seconds": 227,
+        "duration_hms": "00:03:47"
+      }
+    ]
   },
   {
     "id": "X01",
@@ -2114,7 +2162,16 @@
     "favorite_last_seen_at": "2026-12-13",
     "lesson_body_path": "lessons/locate-anything.md",
     "visual_observations": "00:12 文档框选，00:36 红色按钮，00:48 表格，00:54 训练数字，01:06 PBD。",
-    "audio_notes": "00:00–01:07 全段转写审读，定位需求、并行预测与应用。"
+    "audio_notes": "00:00–01:07 全段转写审读，定位需求、并行预测与应用。",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 40518485461,
+        "title": "英伟达开源了定位万物的AI模型，3B参数干出32B战斗力，一句话就能框出图里任何目标，笔记本也能跑",
+        "duration_seconds": 68,
+        "duration_hms": "00:01:08"
+      }
+    ]
   },
   {
     "id": "B58",
@@ -2157,14 +2214,17 @@
     "author": "千灯羽夜",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1WFEi69Ep8/",
-    "reviewed_at": "2026-12-07",
-    "coverage": "官方收藏列表与简介；音视频正文待读",
-    "summary": "简介线索（尚未核查）：视频中的插件可在公F和💗发🔋免费下载有能力请支持插件原作者（下载完有指路）\n完整版：BV1E3Ei6jEug",
-    "verification": "标题和简介中的能力、性能及会议归属尚未核查，不作为学习结论。",
-    "next_action": "2026-12-08已下载双轨媒体；待转写与画面学习后编写讲义。",
-    "references": [],
+    "reviewed_at": "2026-12-14",
+    "coverage": "官方分P核对，无独立字幕，本地全段转写审读与时间轴画面抽查，补读官方文档",
+    "summary": "检查形态键、人形映射、透明层次、衣发碰撞与表情。",
+    "verification": "03:18核对材质队列。插件版本未完全辨认。",
+    "next_action": "在桌宠中回读VRM。",
+    "references": [
+      "https://vrm.dev/en/vrm/how_to_make_vrm/setup_vrm/",
+      "https://vrm.dev/en/univrm/blendshape/univrm_blendshape/"
+    ],
     "note_path": "knowledge/animation/B59.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "已完成视频讲义，未实机复现",
     "full_video_reviewed": false,
     "published_at": "2026-06-11T13:20:38+08:00",
     "favorited_at": "2026-12-06T09:58:33+08:00",
@@ -2172,7 +2232,19 @@
     "duration_hms": "00:07:47",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-07"
+    "favorite_last_seen_at": "2026-12-07",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 39029310497,
+        "title": "【让你的模型活过来】一个视频速通VRM制作！",
+        "duration_seconds": 467,
+        "duration_hms": "00:07:47"
+      }
+    ],
+    "lesson_body_path": "lessons/vrm-avatar-preparation.md",
+    "visual_observations": "核对导入、眼透顺序、裙摆骨链及表情预览。",
+    "audio_notes": "全段中文转写已审读，术语与画面交叉核对。"
   },
   {
     "id": "B60",
@@ -2316,17 +2388,17 @@
     "author": "叮布_Doa",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1SRCuzBErM/",
-    "reviewed_at": "2026-12-10",
-    "coverage": "官方收藏列表与简介；双轨媒体已下载，正文待读",
-    "summary": "简介线索（未完成正文核查）：基于高斯泼溅的实景合成工具完整教程。希望对你有帮助，有什么问题可以在评论区提出\n视频中提到的工具：\nhttps://gith⚡ub.c⚡om/DingBu⚡Doa/See⚡dom\nhttps://gith⚡ub.com/DingBu⚡Doa/See⚡domLauncher",
-    "verification": "未将媒体下载算作视频学习；标题中的能力说法待核查。",
-    "next_action": "官方资料补充见lessons/seedom-setup-notes.md；仍需读取完整视频音轨与画面，核对高斯泼溅操作。",
+    "reviewed_at": "2026-12-13",
+    "coverage": "无可读独立字幕，英语全段转写、时间轴抽帧及关键画面字幕核查，结合12月11日官方资料",
+    "summary": "实拍相机解算后用空物体统一校正点云与相机，再匹配接触阴影、环境反射和散焦。",
+    "verification": "画面确认 GLOMap 和合成节点。简介提及高斯泼溅，片中未见独立训练步骤。未安装实测。",
+    "next_action": "可用短镜头测试跟踪稳定性及背景路径。",
     "references": [
       "https://github.com/DingBuDoa/Seedom",
       "https://github.com/DingBuDoa/SeedomLauncher"
     ],
     "note_path": "knowledge/animation/B65.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "实景合成视频讲义已完成，未实机复现",
     "full_video_reviewed": false,
     "published_at": "2026-12-06T15:16:43+08:00",
     "favorited_at": "2026-12-10T00:48:44+08:00",
@@ -2334,7 +2406,19 @@
     "duration_hms": "00:07:38",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-10"
+    "favorite_last_seen_at": "2026-12-10",
+    "lesson_body_path": "lessons/seedom-compositing.md",
+    "visual_observations": "02:54 GLOMap、03:01 处理分辨率、07:01 散焦及深度接线。",
+    "audio_notes": "中文识别重复越界，弃用后按英语重转，审读至片尾。",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 44218451604,
+        "title": "这才是降维打击！一个你从未见过的实景合成全流程教学",
+        "duration_seconds": 458,
+        "duration_hms": "00:07:38"
+      }
+    ]
   },
   {
     "id": "B66",

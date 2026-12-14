@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-14
+
+- [日报](reports/daily/2026-12-14-bilibili.md) · 新增 VRM 制作，补充定位练习，合并 12 月 13 日的 Seedom 讲义。
+
 ## 2026-12-13
 
 - 学习_llm 67 项、70 P，新增 B68 双栈网络诊断，续做 B57 LocateAnything；补充 ScreenSpot-Pro 图标与文字对比及截图坐标算例。

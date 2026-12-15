@@ -27,7 +27,7 @@
 
 ## 单图角色分层
 
-[AstraLayering实测解读与使用路线](../lessons/astra-layering.md)：结构、临摹与补全分别验收；附工作台步骤和桌宠素材案例。B58/B59/B61已取得媒体，驱动与VRM正文尚待学习。
+[AstraLayering实测解读与使用路线](../lessons/astra-layering.md)：结构、临摹与补全分别验收；附工作台步骤和桌宠素材案例。B58、B59 已有讲义，B61 的目标交互解读见下文。
 
 ## 表情素材与连续驱动
 
@@ -44,3 +44,5 @@
 
 - [VRM 制作](../lessons/vrm-avatar-preparation.md)
 - [实景合成](../lessons/seedom-compositing.md)
+
+- [HAST-SEC v0.2 目标取放](../lessons/hast-sec-targets.md) · 画面解读，公开 v0.1 另列。

@@ -2279,14 +2279,18 @@
     "author": "流明_Lumen_",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1guJR6sEVL/",
-    "reviewed_at": "2026-12-07",
-    "coverage": "官方收藏列表与简介；音视频正文待读",
-    "summary": "简介线索（尚未核查）：这是HAST-SEC v0.2, 混合自适应语义时序骨骼控制与估计系统的实机展示. 在兼容v0.1语义骨骼控制能力的基础上, 本次展示全新房间交互以及近距、远距和高低位连续随机取放. 无需为每个目标位置单独制作完整动画, 动作随目标坐标展开. 结合约束逆运动学、姿态投影与时序衔接, 让转向、行走、俯身、伸手、搬运与放置连续进行. \n    视频同步展示运行资源占用与时间序列变化, 让语言交互、动作规划和运动优化的过程直接可见.技术原型持续迭代中, 仍有不足, 后续会逐代改善. 欢迎关注或加群交流反馈, 群",
-    "verification": "标题和简介中的能力、性能及会议归属尚未核查，不作为学习结论。",
-    "next_action": "2026-12-08已下载双轨媒体；待转写与画面学习后编写讲义。",
-    "references": [],
+    "reviewed_at": "2026-12-15",
+    "coverage": "全时轴16张抽帧，9处内嵌字幕和2处界面细查，ASR无效，补读作者仓库",
+    "summary": "目标位置如何影响角色站位、取放和恢复，分清 v0.2 演示与 v0.1 公开入口。",
+    "verification": "参数口径不同，未找到同版运行包，未实测。",
+    "next_action": "有同版本程序后测试随机目标成功率。",
+    "references": [
+      "https://github.com/sola1039/HAST-SEC",
+      "https://github.com/sola1039/HAST-SEC/tree/main/v0.1",
+      "https://docs.blender.org/manual/en/dev/animation/constraints/tracking/ik_solver.html"
+    ],
     "note_path": "knowledge/animation/B61.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "learning_status": "画面解读已完成，音轨未获得可信口播",
     "full_video_reviewed": false,
     "published_at": "2026-10-19T22:19:02+08:00",
     "favorited_at": "2026-12-06T09:46:23+08:00",
@@ -2294,7 +2298,19 @@
     "duration_hms": "00:02:27",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-07"
+    "favorite_last_seen_at": "2026-12-07",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 42877585871,
+        "title": "0.9B - 实现目标驱动的动作生成与控制 | Hast-Sec V0.2架构实机演示",
+        "duration_seconds": 147,
+        "duration_hms": "00:02:27"
+      }
+    ],
+    "lesson_body_path": "lessons/hast-sec-targets.md",
+    "visual_observations": "00:50 物体位置，01:44 约束与时序，02:15 总参数。",
+    "audio_notes": "音轨有信号，ASR重复和无关片尾均弃用。"
   },
   {
     "id": "B62",
@@ -2302,16 +2318,16 @@
     "platform": "bilibili",
     "title": "零基础大肥鱼互动AI教程",
     "author": "阳子YoungZi",
-    "category": "DSH",
+    "category": "设计与内容制作",
     "url": "https://www.bilibili.com/video/BV1ccktzvEwf/",
-    "reviewed_at": "2026-12-07",
-    "coverage": "官方收藏列表与简介；音视频正文待读",
-    "summary": "简介线索（尚未核查）：教程制作不易，如果对你有帮助的话，可否给一个三连支持一下！\n形象来源于：@Y悠嗖O  @这个刀子真甜  \n场景提示词：\n室内客厅的一角，一张浅色实木餐桌的桌面特写，整块宽木板、木纹横向直纹清晰，\n表面有细微划痕与使用痕迹，桌面占据画面绝大部分，远处的桌沿边缘清晰可见，\n桌沿之外是虚化的米灰色亚麻布艺沙发，桌面与背景有明显的高低落差。\n阳光从画面左上方的窗户斜射进来，桌面上形成大片接近过曝的暖白光斑，\n光斑边缘有树叶与窗框形状的斑驳投影，所有物体的影子清晰而柔和、朝右下方延伸。\n一只圆润的橘白虎斑猫站在桌子",
-    "verification": "标题和简介中的能力、性能及会议归属尚未核查，不作为学习结论。",
-    "next_action": "2026-12-08已下载双轨媒体；待转写与画面学习后编写讲义。",
+    "reviewed_at": "2026-12-15",
+    "coverage": "全段中文ASR审读、全时轴画面及三处界面复核",
+    "summary": "两张参考图分别约束角色与场景，编排动作、重做光影和剪辑。",
+    "verification": "片中为预生成短片。未实测平台积分、权限和生成效果。",
+    "next_action": "可用原创素材对照两版光照。",
     "references": [],
-    "note_path": "knowledge/dsh/B62.md",
-    "learning_status": "媒体已下载，待正文学习",
+    "note_path": "knowledge/design/B62.md",
+    "learning_status": "视频流程讲义已完成，未实机复现",
     "full_video_reviewed": false,
     "published_at": "2026-12-04T22:21:36+08:00",
     "favorited_at": "2026-12-06T09:36:01+08:00",
@@ -2319,7 +2335,19 @@
     "duration_hms": "00:05:24",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-12-07"
+    "favorite_last_seen_at": "2026-12-07",
+    "parts": [
+      {
+        "page": 1,
+        "cid": 44170940022,
+        "title": "零基础大肥鱼互动AI教程",
+        "duration_seconds": 324,
+        "duration_hms": "00:05:24"
+      }
+    ],
+    "lesson_body_path": "lessons/first-person-video.md",
+    "visual_observations": "01:19 两张参考，01:42 技能搜索，02:41 视频参数。",
+    "audio_notes": "全段转写已读，未采用存疑音乐名称。"
   },
   {
     "id": "B63",

@@ -1690,14 +1690,14 @@
     "author": "凌曦沫呀",
     "category": "DSH",
     "url": "https://www.bilibili.com/video/BV12dxA6QEEy/",
-    "reviewed_at": "2026-11-24",
-    "coverage": "已读取收藏列表与简介；音视频待阅读",
-    "summary": "简介线索：百分百原创！你绝对没见过的视频通话功能！思路来自于流量地球作品，后续会继续更新相关内容，感谢支持！",
-    "verification": "功能展示或预告，尚未核查实现、发布状态和安装方法。",
-    "next_action": "优先读取这两条新收藏的音轨和画面，区分展示能力与实际可用入口。",
+    "reviewed_at": "2026-12-16",
+    "coverage": "复用视频及旧转写，抽看20帧。",
+    "summary": "从设备选择到记忆曲线，区分即时反馈、会话状态与持久偏好。",
+    "verification": "预告未披露算法和延迟，示例为自拟。",
+    "next_action": "核实可用版本及重叠语音条件下的记忆写入。",
     "references": [],
     "note_path": "knowledge/dsh/B39.md",
-    "learning_status": "新增待学习",
+    "learning_status": "画面解读与自拟实践，未复现",
     "full_video_reviewed": false,
     "published_at": "2026-10-30T02:03:08+08:00",
     "favorited_at": "2026-11-24T21:45:34+08:00",
@@ -1705,7 +1705,10 @@
     "duration_hms": "00:01:21",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-11-24"
+    "favorite_last_seen_at": "2026-12-16",
+    "lesson_body_path": "lessons/call-memory.md",
+    "visual_observations": "00:17 设备选择，00:45 遗忘曲线，01:07 竖屏。",
+    "audio_notes": "公开字幕列表为空，音轨有信号，ASR重复未采信。"
   },
   {
     "id": "B40",
@@ -2546,5 +2549,35 @@
     "lesson_body_path": "lessons/dual-stack-observations.md",
     "visual_observations": "01:24 检测页 n/a；后段展示 Windows、移动端、路由器与域名解析。",
     "audio_notes": "按讲义时间轴记录，专有名词以画面为准。"
+  },
+  {
+    "id": "B69",
+    "source_id": "BV1ZSCmzxEYN",
+    "platform": "bilibili",
+    "title": "GPT-6.3 Astra也太强了吧一句话就把网站改成这样了感觉以后真要失业了",
+    "author": "ハイルラプラス",
+    "category": "设计与内容制作",
+    "url": "https://www.bilibili.com/video/BV1ZSCmzxEYN/",
+    "summary": "用暗面承载入口、亮面呈现角色，按指针坐标驱动视线。",
+    "verification": "未见生成过程，标题模型及一句话改站未证实。",
+    "next_action": "待取得改版前后对照与可操作站点。",
+    "references": [
+      "https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect"
+    ],
+    "note_path": "knowledge/design/B69.md",
+    "published_at": "2026-12-14T01:36:46+08:00",
+    "favorited_at": "2026-12-16T19:54:34+08:00",
+    "duration_seconds": 18,
+    "duration_hms": "00:00:18",
+    "part_count": 1,
+    "favorite_folder_id": "4521263039",
+    "lesson_body_path": "lessons/character-hero.md",
+    "visual_observations": "00:07–00:09 播放入口近景，00:15 人物近景。",
+    "coverage": "新下载双轨，抽看17帧并检查全段转写。",
+    "reviewed_at": "2026-12-16",
+    "favorite_last_seen_at": "2026-12-16",
+    "learning_status": "画面解读与自拟实践，未复现",
+    "full_video_reviewed": false,
+    "audio_notes": "公开字幕列表为空，音轨有信号，ASR重复未采信。"
   }
 ]

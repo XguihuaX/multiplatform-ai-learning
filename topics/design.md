@@ -23,3 +23,7 @@ X26画面14.3秒已定位[hugohe3/ppt-master](https://github.com/hugohe3/ppt-mas
 [多人生图展示解读](../lessons/multi-character-image-demo.md)：属性归属、空间关系与评价练习。
 
 - [第一人称互动短片](../lessons/first-person-video.md) · 角色和场景双参考、动作编排与重打光。
+
+## 角色主页
+
+[B69 角色视线与入口设计](../lessons/character-hero.md) · 用指针往返检验真实交互。

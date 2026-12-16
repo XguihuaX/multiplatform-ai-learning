@@ -25,3 +25,7 @@
 ## 2026-12-07：理解扩展再组合
 
 [Skill、MCP、CLI、Hook及checkup详细讲义](../lessons/agent-extension-checkup.md)：区分流程、外部连接、程序、事件检查与宿主插件，附自动学习工作流案例及真实视频时间轴。
+
+## 通话与记忆
+
+[B39 从设备选择到记忆写入](../lessons/call-memory.md) · 用重叠称呼测试长期偏好。

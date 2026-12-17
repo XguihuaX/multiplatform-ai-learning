@@ -29,3 +29,7 @@
 ## 通话与记忆
 
 [B39 从设备选择到记忆写入](../lessons/call-memory.md) · 用重叠称呼测试长期偏好。
+
+## 从人物素材到日程自拍
+
+先用 [B32 四库建档](../lessons/dsh-selfie-library.md) 做手动对照，再用 [B30 日程联动](../lessons/dsh-schedule-selfie.md) 检查当前活动与照片。

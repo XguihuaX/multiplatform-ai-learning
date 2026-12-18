@@ -1622,22 +1622,28 @@
     "author": "流明_Lumen_",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1f8sh6JE8S/",
-    "reviewed_at": "2026-11-21",
-    "coverage": "收藏列表及简介；音视频正文待阅读",
-    "summary": "简介线索：这是Reflex Body, 我们为真实交互打造的躯体控制模型, 本期首发版本skill11b。参数总量约0.001B, 内存占用约200MB, 面对真实存在的复杂交互与扰动, 稳定率达99%以上, 手机与嵌入式设备依然流畅运行, 从此告别庞大的算力吞吐，重新定义躯体控制与训练的全流程.\n     表情与拟真交互系统仍在开发中, 交互APP会在不久后开放测试, 表情与反馈控制也会同步到来, 敬请期待. 欢迎关注, 也欢迎交流反馈，群号在评论区置顶.",
-    "verification": "本项尚未阅读音视频正文，简介中的能力与数字仅作后续核查线索。",
-    "next_action": "读取音轨与关键画面后补详细总结及时间点。",
-    "references": [],
+    "reviewed_at": "2026-12-18",
+    "coverage": "公开字幕为空，审读全段 ASR，25 帧抽样加 3 帧定点核对，作者仓库。",
+    "summary": "拉拽时通过姿势调整与迈步保持平衡，连续复合刺激仍有较高倒地率。",
+    "verification": "公开版 skill11b 只支持拉拽，作者数据按条件拆分。",
+    "next_action": "同轨迹比较 skill07 与 skill11b。",
+    "references": [
+      "https://github.com/sola1039/HAST-SEC",
+      "https://github.com/sola1039/HAST-SEC/tree/main/ReflexBody"
+    ],
     "note_path": "knowledge/animation/B36.md",
-    "learning_status": "已建档，待正文学习",
+    "learning_status": "专题讲义完成，未实机复现",
     "full_video_reviewed": false,
     "published_at": "2026-11-19T19:18:59+08:00",
     "favorited_at": "2026-11-21T19:05:05+08:00",
     "duration_seconds": 153,
     "duration_hms": "00:02:33",
     "part_count": 1,
-    "favorite_last_seen_at": "2026-11-24",
-    "favorite_folder_id": "4521263039"
+    "favorite_last_seen_at": "2026-12-18",
+    "favorite_folder_id": "4521263039",
+    "lesson_body_path": "lessons/reflex-body.md",
+    "visual_observations": "00:27 模型标注，01:50 部位交互，02:06 牵手。",
+    "audio_notes": "对照画面核查参数、实时反馈和训练口径。"
   },
   {
     "id": "B37",
@@ -2587,5 +2593,35 @@
     "learning_status": "画面解读与自拟实践，未复现",
     "full_video_reviewed": false,
     "audio_notes": "公开字幕列表为空，音轨有信号，ASR重复未采信。"
+  },
+  {
+    "id": "B70",
+    "source_id": "BV1WSUuz6EX6",
+    "platform": "bilibili",
+    "title": "【Astra6.3/含工程&Skill】magical, very magical world 片段测试",
+    "author": "Cyaegha_Xu",
+    "category": "3D与动画",
+    "url": "https://www.bilibili.com/video/BV1WSUuz6EX6/",
+    "summary": "Python 编排与 OpenGL 合成，按设计、运动和节奏拆解音乐动画。",
+    "verification": "已核对项目说明和 Skill 文本，模型与额度为作者自述。",
+    "next_action": "本地核对工程及两版入场。",
+    "references": [
+      "https://github.com/novahanser/ai-motion-creation/tree/main/projects/iris-vii-r13"
+    ],
+    "note_path": "knowledge/animation/B70.md",
+    "published_at": "2026-12-16T08:00:00+08:00",
+    "favorited_at": "2026-12-17T21:11:29+08:00",
+    "duration_seconds": 39,
+    "duration_hms": "00:00:39",
+    "part_count": 1,
+    "favorite_folder_id": "4521263039",
+    "lesson_body_path": "lessons/iris-motion.md",
+    "visual_observations": "00:27–00:30 纸鹤与圆窗，00:35–00:38 花眼与题签。",
+    "coverage": "公开字幕为空，双轨检查，逐秒抽看39帧，作者说明及 Skill。",
+    "audio_notes": "音轨有信号，转写仅得到无关短语，弃用。",
+    "reviewed_at": "2026-12-18",
+    "favorite_last_seen_at": "2026-12-18",
+    "learning_status": "专题讲义完成，未实机复现",
+    "full_video_reviewed": false
   }
 ]

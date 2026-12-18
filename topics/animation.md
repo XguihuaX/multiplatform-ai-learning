@@ -46,3 +46,7 @@
 - [实景合成](../lessons/seedom-compositing.md)
 
 - [HAST-SEC v0.2 目标取放](../lessons/hast-sec-targets.md) · 画面解读，公开 v0.1 另列。
+
+## 编排镜头与响应外力
+
+[B70 音乐动画的三种 Skill](../lessons/iris-motion.md)用于预定镜头，[B36 ReflexBody](../lessons/reflex-body.md)用于实时拉拽与平衡控制。

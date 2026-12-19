@@ -50,3 +50,7 @@
 ## 编排镜头与响应外力
 
 [B70 音乐动画的三种 Skill](../lessons/iris-motion.md)用于预定镜头，[B36 ReflexBody](../lessons/reflex-body.md)用于实时拉拽与平衡控制。
+
+## 角色修改与验证
+
+[B50 Zipzi 与 Python SDK](../lessons/zipzi-controls.md) · 检查微笑和颈部旋转的叠加。

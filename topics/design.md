@@ -27,3 +27,7 @@ X26画面14.3秒已定位[hugohe3/ppt-master](https://github.com/hugohe3/ppt-mas
 ## 角色主页
 
 [B69 角色视线与入口设计](../lessons/character-hero.md) · 用指针往返检验真实交互。
+
+## 角色修改与验证
+
+[B41 分支对照与局部重绘](../lessons/nai-branches.md) · 从同一原图比较两种修改。

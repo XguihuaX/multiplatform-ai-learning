@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-19
+
+[每日报告](reports/daily/2026-12-19-bilibili.md) · 补读 B41 生图版本管理与 B50 Zipzi 的 AI 协同建模。
+
 ## 2026-12-18
 
 [每日报告](reports/daily/2026-12-18-bilibili.md) · 新增 B70 音乐动画 Skill，补读 B36 ReflexBody 公开版本与基线测试。

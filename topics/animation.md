@@ -54,3 +54,7 @@
 ## 角色修改与验证
 
 [B50 Zipzi 与 Python SDK](../lessons/zipzi-controls.md) · 检查微笑和颈部旋转的叠加。
+
+## 静态外观和动作分开验证
+
+[B35 首帧与日常节奏](../lessons/everyday-anime.md) · [B43 表情与局部上色](../lessons/face-uv.md)

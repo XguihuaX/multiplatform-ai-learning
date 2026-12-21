@@ -33,3 +33,7 @@
 ## 从人物素材到日程自拍
 
 先用 [B32 四库建档](../lessons/dsh-selfie-library.md) 做手动对照，再用 [B30 日程联动](../lessons/dsh-schedule-selfie.md) 检查当前活动与照片。
+
+## 操作反馈与完成条件
+
+[B55 工具执行前查资料](../lessons/dsh-research-guard.md) · 区分检索记录与依据质量。

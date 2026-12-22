@@ -31,3 +31,7 @@ X26画面14.3秒已定位[hugohe3/ppt-master](https://github.com/hugohe3/ppt-mas
 ## 角色修改与验证
 
 [B41 分支对照与局部重绘](../lessons/nai-branches.md) · 从同一原图比较两种修改。
+
+## 从选题到数据动效
+
+[B53 选题与复盘](../lessons/creator-review.md) · [B54 用代码更新数据动画](../lessons/vibe-motion-edit.md)

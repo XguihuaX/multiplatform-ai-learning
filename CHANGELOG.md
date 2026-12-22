@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-22
+
+[每日报告](reports/daily/2026-12-22-bilibili.md) · 补读 B53 自媒体工作流和 B54 Vibe Motion。
+
 ## 2026-12-21
 
 [每日报告](reports/daily/2026-12-21-bilibili.md) · 补读 B55 资料网与 B47 跨屏桌宠。

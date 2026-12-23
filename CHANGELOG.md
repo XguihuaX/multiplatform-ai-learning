@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-23
+
+[每日报告](reports/daily/2026-12-23-bilibili.md) · 补读 B51 DeepSeek Harness，增加用量计算器。
+
 ## 2026-12-22
 
 [每日报告](reports/daily/2026-12-22-bilibili.md) · 补读 B53 自媒体工作流和 B54 Vibe Motion。

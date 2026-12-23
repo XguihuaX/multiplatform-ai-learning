@@ -37,3 +37,7 @@
 ## 操作反馈与完成条件
 
 [B55 工具执行前查资料](../lessons/dsh-research-guard.md) · 区分检索记录与依据质量。
+
+## 用量与预算
+
+[B51 八种节省方法与十五条视频预算](../lessons/dsh-token-cost.md) · [本地计算器](../scripts/usage_cost.py)

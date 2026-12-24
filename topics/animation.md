@@ -58,3 +58,7 @@
 ## 静态外观和动作分开验证
 
 [B35 首帧与日常节奏](../lessons/everyday-anime.md) · [B43 表情与局部上色](../lessons/face-uv.md)
+
+## 多参考视频
+
+[B49 H3 单采与双采](../lessons/h3-reference-video.md) · 从动作连续性和成片耗时判断工作流。

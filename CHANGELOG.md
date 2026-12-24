@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-24
+
+[每日报告](reports/daily/2026-12-24-bilibili.md) · 补读 B49 H3 多参考视频与动作验收。
+
 ## 2026-12-23
 
 [每日报告](reports/daily/2026-12-23-bilibili.md) · 补读 B51 DeepSeek Harness，增加用量计算器。

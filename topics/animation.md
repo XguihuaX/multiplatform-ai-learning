@@ -62,3 +62,7 @@
 ## 多参考视频
 
 [B49 H3 单采与双采](../lessons/h3-reference-video.md) · 从动作连续性和成片耗时判断工作流。
+
+## 三视图与角色造型
+
+[B52 用 Codex 迭代 Blender 角色](../lessons/blender-character-views.md) · 分别检查眼部比例和侧面头深。

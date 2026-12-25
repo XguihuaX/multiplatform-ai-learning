@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-25
+
+[每日报告](reports/daily/2026-12-25-bilibili.md) · 补读 B52 Blender 角色三视图与眼部对照。
+
 ## 2026-12-24
 
 [每日报告](reports/daily/2026-12-24-bilibili.md) · 补读 B49 H3 多参考视频与动作验收。

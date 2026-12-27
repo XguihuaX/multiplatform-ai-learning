@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-27
+
+[每日报告](reports/daily/2026-12-27-bilibili.md) · B31 小镇直播分析和离线示例。
+
 ## 2026-12-25
 
 [每日报告](reports/daily/2026-12-25-bilibili.md) · 补读 B52 Blender 角色三视图与眼部对照。

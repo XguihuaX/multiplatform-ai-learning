@@ -33,3 +33,7 @@ X23原口播完整七条为：总管角色、少而精、成功后保存Skill、
 ## 操作反馈与完成条件
 
 [B47 桌宠跨屏互动](../lessons/fuzzi-wink.md) · 用沙漏验证切换与重连。
+
+## 直播角色的位置与状态
+
+[B31 小镇导游](../lessons/soullink-town.md) · [过期台词与受阻测试](../scripts/tour_state_demo.py)

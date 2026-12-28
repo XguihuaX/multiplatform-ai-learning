@@ -66,3 +66,7 @@
 ## 三视图与角色造型
 
 [B52 用 Codex 迭代 Blender 角色](../lessons/blender-character-views.md) · 分别检查眼部比例和侧面头深。
+
+## 有限动画
+
+[B42 一人制作与局部重画](../lessons/limited-animation.md) · [八秒分镜表](../templates/limited-animation.csv)

@@ -70,3 +70,7 @@
 ## 有限动画
 
 [B42 一人制作与局部重画](../lessons/limited-animation.md) · [八秒分镜表](../templates/limited-animation.csv)
+
+## 手绘画风与场景连续性
+
+[B40 从人设到视频](../lessons/hand-drawn-continuity.md) · [跨镜头检查单](../templates/animation-continuity.md)

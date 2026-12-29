@@ -1739,14 +1739,16 @@
     "author": "是古手梨花sama",
     "category": "3D与动画",
     "url": "https://www.bilibili.com/video/BV1vsyUzxEtq/",
-    "reviewed_at": "2026-11-29",
-    "coverage": "11月28日收藏列表及简介；音视频正文待阅读",
-    "summary": "简介线索：本期视频成本爆炸高，求关注和一键三连！",
-    "verification": "尚未核查音视频；标题中的开源与能力说法待原始项目核验。",
-    "next_action": "取得音视频后补详细学习文档与真实时间戳。",
-    "references": [],
+    "reviewed_at": "2026-12-29",
+    "coverage": "公开字幕为空，全段转写审读、53 帧抽样和 19 处定点。",
+    "summary": "按人物画法、场景光源、机位与动作分工控制跨镜头连续性。",
+    "verification": "核对内嵌字幕与置顶评论，动态接口返回 412。",
+    "next_action": "取得并验证作者 Skill 和工作流。",
+    "references": [
+      "https://space.bilibili.com/6161960/dynamic"
+    ],
     "note_path": "knowledge/animation/B40.md",
-    "learning_status": "新增待正文学习",
+    "learning_status": "讲义完成，未取得作者原包",
     "full_video_reviewed": false,
     "published_at": "2026-11-26T15:44:30+08:00",
     "favorited_at": "2026-11-28T16:46:25+08:00",
@@ -1754,7 +1756,10 @@
     "duration_hms": "00:17:37",
     "part_count": 1,
     "favorite_folder_id": "4521263039",
-    "favorite_last_seen_at": "2026-11-28"
+    "favorite_last_seen_at": "2026-12-29",
+    "lesson_body_path": "lessons/hand-drawn-continuity.md",
+    "visual_observations": "08:48 造型与定稿，12:50 窗位，13:50 补近景，16:39 提示规则。",
+    "audio_notes": "按画面校正模型及配置名。"
   },
   {
     "id": "B41",

@@ -41,3 +41,7 @@
 ## 用量与预算
 
 [B51 八种节省方法与十五条视频预算](../lessons/dsh-token-cost.md) · [本地计算器](../scripts/usage_cost.py)
+
+## 角色记忆与操作许可
+
+[B56 SurfCore 先行版](../lessons/surfcore-decisions.md) · [双签与场合隔离示例](../scripts/consent_demo.py)

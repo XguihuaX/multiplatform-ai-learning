@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-30
+
+[每日报告](reports/daily/2026-12-30-bilibili.md) · B56 SurfCore、向量记忆与双签示例。
+
 ## 2026-12-29
 
 [每日报告](reports/daily/2026-12-29-bilibili.md) · B40 手绘动画与跨镜头检查单。

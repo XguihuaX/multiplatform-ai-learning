@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-31
+
+[每日报告](reports/daily/2026-12-31-bilibili.md) · B37 上下文回读与本地检索。
+
 ## 2026-12-30
 
 [每日报告](reports/daily/2026-12-30-bilibili.md) · B56 SurfCore、向量记忆与双签示例。

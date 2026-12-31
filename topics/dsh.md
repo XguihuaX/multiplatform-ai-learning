@@ -45,3 +45,7 @@
 ## 角色记忆与操作许可
 
 [B56 SurfCore 先行版](../lessons/surfcore-decisions.md) · [双签与场合隔离示例](../scripts/consent_demo.py)
+
+## 上下文归档与回读
+
+[B37 Live Compact](../lessons/dsh-live-compact.md) · [关键词检索与按行回读](../scripts/lesson_lookup.py)

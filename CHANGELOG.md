@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2027-01-02
+
+[日报](reports/daily/2027-01-02-bilibili.md) · B10 HairDeck 单图发片、Blender 试戴和动态验证。
+
 ## 2026-12-31
 
 [每日报告](reports/daily/2026-12-31-bilibili.md) · B37 上下文回读与本地检索。

@@ -140,7 +140,7 @@
 | [B03 · Blender卡提希娅3D角色建模教程](animation/B03.md) | 页面元信息 |
 | [B04 · 一键制作MMD真的实现了！震惊瘫坐！](animation/B04.md) | 页面简介 |
 | [B09 · 开源：全AI模型生成工作流](animation/B09.md) | 页面元信息 |
-| [B10 · HairDeck单张生成风格化发片整合包](animation/B10.md) | 页面详细简介与原项目链接 |
+| [B10 · HairDeck单张生成风格化发片整合包](animation/B10.md) | 公开字幕为空，复用全片 ASR，22 帧抽样，后段无可靠解说。 |
 | [B11 · 仅需24MB内存！轻量化的ADRY实时AI动画方案](animation/B11.md) | 页面简介 |
 | [B16 · 如何丝滑地解决AI视频的衔接问题](animation/B16.md) | 页面简介 |
 | [B17 · HAST-SEC：0.8B让3D角色听懂中文并实时行动](animation/B17.md) | 页面简介 |

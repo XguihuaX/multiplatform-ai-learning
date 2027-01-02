@@ -293,15 +293,17 @@
     "source_id": "BV1DnnZ6iESP",
     "title": "仅需24MB内存！轻量化的ADRY实时AI动画方案",
     "category": "3D与动画",
-    "coverage": "页面简介",
-    "summary": "作者将其描述为实时AI动画的早期探索，关联ADRY方向。",
-    "verification": "24MB具体指模型、运行时还是整个系统没有明确证据，不能按总内存预算使用。",
-    "next_action": "补读模型输入输出、设备、帧率、测量口径及完整动作演示。",
-    "references": [],
+    "coverage": "公开字幕为空，抽样 15 帧，核对两处局部。",
+    "summary": "目标转向演示，面板列出动作匹配、支撑脚 IK 和头部平滑。",
+    "verification": "动作库 19,832 帧、30 Hz 约合 11 分钟。24 MB 统计范围与作者具体模型未知。",
+    "next_action": "用同一路径比较支撑脚最大偏移和转向等待帧数。",
+    "references": [
+      "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html"
+    ],
     "platform": "bilibili",
     "url": "https://www.bilibili.com/video/BV1DnnZ6iESP/",
     "full_video_reviewed": false,
-    "reviewed_at": "2026-11-16",
+    "reviewed_at": "2027-01-02",
     "note_path": "knowledge/animation/B11.md",
     "media_downloaded": true,
     "media_parts": 1,
@@ -310,8 +312,12 @@
     "duration_seconds": 61,
     "duration_hms": "00:01:01",
     "part_count": 1,
-    "favorite_last_seen_at": "2026-11-24",
-    "favorite_folder_id": "4521263039"
+    "favorite_last_seen_at": "2027-01-02",
+    "favorite_folder_id": "4521263039",
+    "learning_status": "画面讲义完成，口播不可用，未复现",
+    "lesson_body_path": "lessons/locomotion.md",
+    "visual_observations": "00:26 与 00:36 放大参数面板。",
+    "audio_notes": "音轨有信号，ASR 无可信解说。"
   },
   {
     "id": "B12",

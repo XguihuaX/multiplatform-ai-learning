@@ -2,7 +2,7 @@
 
 ## 2027-01-02
 
-[日报](reports/daily/2027-01-02-bilibili.md) · B10 HairDeck 单图发片、Blender 试戴和动态验证。
+[日报](reports/daily/2027-01-02-bilibili.md) · B10 HairDeck 单图发片、Blender 试戴和动态验证。晚间补充 B11 转向与落脚分析。
 
 ## 2026-12-31
 
